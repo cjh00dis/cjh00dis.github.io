@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Academic curriculum vitae of Jungho Choo, an industrial time-series and prognostics researcher.">
+  <title>Curriculum Vitae | Jungho Choo</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .cv-page { background: var(--paper, #f7f8f7); color: var(--ink, #172a25); font: 1rem/1.65 var(--sans, system-ui, sans-serif); }
+    .cv-shell { width: min(100% - 2rem, 50rem); margin-inline: auto; }
+    .cv-toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .75rem; padding-block: 1.25rem; }
+    .cv-toolbar a, .cv-toolbar button { font: 650 .88rem/1.4 var(--sans, system-ui, sans-serif); }
+    .cv-toolbar button { padding: .6rem .85rem; border: 1px solid var(--accent, #235e52); border-radius: .3rem; background: transparent; color: var(--accent, #235e52); cursor: pointer; }
+    .cv-toolbar button:hover { background: var(--accent, #235e52); color: #fff; }
+    .cv-page a { text-underline-offset: .16em; }
+    .cv-page :focus-visible { outline: 2px solid var(--accent, #235e52); outline-offset: 4px; }
+    .cv-content { display: block; padding: clamp(1.1rem, 5vw, 3.5rem); margin-bottom: 3rem; border: 1px solid var(--line, #dce3df); background: #fff; }
+    .cv-heading { margin-bottom: 1.75rem; }
+    .cv-heading h1 { margin: .15rem 0; font: 400 clamp(2.4rem, 7vw, 4.25rem)/1.06 var(--serif, Georgia, serif); letter-spacing: -.035em; }
+    .cv-heading p { margin: .3rem 0; }
+    .cv-heading-label { color: var(--accent, #235e52); font-size: .83rem; font-weight: 650; }
+    .cv-section { margin-top: 1.55rem; padding-top: .8rem; border-top: 1px solid var(--line, #dce3df); }
+    .cv-section h2 { margin: 0 0 .65rem; font: 400 1.55rem/1.2 var(--serif, Georgia, serif); }
+    .cv-list { padding: 0; margin: 0; list-style: none; }
+    .cv-list > li + li { margin-top: .75rem; }
+    .cv-entry { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: .15rem 1.25rem; }
+    .cv-date { font-size: .85em; color: var(--muted, #53665f); text-align: right; }
+    .cv-note { display: block; color: var(--muted, #53665f); }
+    @media (max-width: 32rem) {
+      .cv-entry { grid-template-columns: minmax(0, 1fr); }
+      .cv-date { text-align: start; }
+    }
+    @media print {
+      @page { size: A4; margin: 15mm; }
+      .cv-page { background: #fff; color: #18221e; font-size: 10.5pt; }
+      .cv-toolbar { display: none; }
+      .cv-shell { width: 100%; }
+      .cv-content { padding: 0; margin: 0; border: 0; }
+      .cv-heading h1 { font-size: 27pt; }
+      .cv-section h2 { break-after: avoid; }
+      .cv-list li { break-inside: avoid; }
+      .cv-entry { grid-template-columns: minmax(0, 1fr) auto; }
+      .cv-date { text-align: end; }
+    }
+  </style>
+</head>
+<body class="cv-page">
+  <nav class="cv-toolbar cv-shell" aria-label="Curriculum vitae">
+    <a href="index.html">← Back to homepage</a>
+    <button type="button" onclick="window.print()">Print or save as PDF</button>
+  </nav>
+
+  <main class="cv-content cv-shell" id="main">
+    <header class="cv-heading">
+      <p class="cv-heading-label">Curriculum vitae</p>
+      <h1>Jungho Choo</h1>
+      <p><a href="mailto:jhchoo@pusan.ac.kr">jhchoo@pusan.ac.kr</a> · Busan, South Korea</p>
+    </header>
+
+    <section class="cv-section">
+      <h2>Research interests</h2>
+      <p>Time-series representation learning and domain adaptation for industrial sensor data, with applications in prognostics and health management under distribution shift and limited labels.</p>
+    </section>
+
+    <section class="cv-section">
+      <h2>Education</h2>
+      <ul class="cv-list" role="list">
+        <li class="cv-entry">
+          <div>
+            <strong>M.S., Pusan National University</strong>
+            <span class="cv-note">Advisor: Hyerim Bae</span>
+            <span class="cv-note">Thesis: <cite>Domain-Adaptive Health Indicator Construction Using Degradation Stage Learning and a Cross-Domain Autoencoder</cite></span>
+          </div>
+          <span class="cv-date">Sep 2024 – Aug 2026</span>
+        </li>
+        <li class="cv-entry">
+          <div>
+            <strong>Bachelor of Economics and Bachelor of Security, Daejeon University</strong>
+            <span class="cv-note">Summa cum laude</span>
+          </div>
+          <span class="cv-date">Mar 2020 – Feb 2024</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="cv-section">
+      <h2>Research and teaching experience</h2>
+      <ul class="cv-list" role="list">
+        <li class="cv-entry">
+          <div>
+            <strong>Research Assistant, Bigdata Analytics Engineering Lab</strong>
+            <span class="cv-note">Domain adaptation for equipment degradation data and deep learning for time-series prediction and representation learning.</span>
+          </div>
+          <span class="cv-date">Jan 2024 – Present</span>
+        </li>
+        <li class="cv-entry">
+          <div>
+            <strong>Teaching Assistant, LG Electronics Training Program</strong>
+            <span class="cv-note">Lab session at Pusan National University.</span>
+          </div>
+          <span class="cv-date">Jun 2025</span>
+        </li>
+        <li class="cv-entry">
+          <div>
+            <strong>Research Assistant, Institute for National Security and Military Affairs</strong>
+            <span class="cv-note">Time-series forecasting research.</span>
+          </div>
+          <span class="cv-date">Jul 2022 – Dec 2023</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="cv-section" id="publications">
+      <h2>Publications and preprints</h2>
+      <ul class="cv-list" role="list">
+        <li>
+          <a href="https://arxiv.org/abs/2609.30972">Factorized axis convolutional gated recurrent unit with dynamic adaptive pooling for remaining useful life prediction of rolling bearings</a>
+          <span class="cv-note">Hanbyeol Park, <strong>Jungho Choo</strong>, and Hyerim Bae. arXiv preprint, Sep 2026.</span>
+        </li>
+        <li>
+          <strong>Adaptive Source Weighting for RUL Prediction in Multi-Domain Environments</strong>
+          <span class="cv-note"><strong>Jungho Choo</strong>, Hanbyeol Park, Junseo Park, Yunkyung Park, and Hyerim Bae. Accepted at the 26th IEEE International Conference on Software Quality, Reliability, and Security (QRS 2026).</span>
+        </li>
+        <li>
+          <a href="https://doi.org/10.1109/JSEN.2026.3702985">Multidomain Supervised Time–Frequency Feature Fusion Autoencoder for Health Indicator Extraction in Rotating Machinery</a>
+          <span class="cv-note">Hanbyeol Park, <strong>Jungho Choo</strong>, Gawon Lee, and Hyerim Bae. <cite>IEEE Sensors Journal</cite>, 2026.</span>
+        </li>
+        <li>
+          <a href="https://arxiv.org/abs/2603.10430">Domain-Adaptive Health Indicator Learning with Degradation-Stage Synchronized Sampling and Cross-Domain Autoencoder</a>
+          <span class="cv-note"><strong>Jungho Choo</strong>, Hanbyeol Park, Gawon Lee, Yunkyung Park, and Hyerim Bae. arXiv preprint, Mar 2026.</span>
+        </li>
+        <li>
+          <a href="https://doi.org/10.7232/JKIIE.2025.51.5.412">Health Indicator Construction using the Equipment’s Failure Stage Degradation Function</a>
+          <span class="cv-note"><strong>Jungho Choo</strong>, Hanbyeol Park, Yunkyung Park, and Hyerim Bae. <cite>Journal of the Korean Institute of Industrial Engineers</cite>, 2025.</span>
+        </li>
+        <li>
+          <a href="https://doi.org/10.7232/JKIIE.2025.51.5.425">A Forecasting Framework of Ship Fuel Consumption using Temporal Patterns in Sensor Data</a>
+          <span class="cv-note">Hyunha Lee, Dohee Kim, <strong>Jungho Choo</strong>, Sangmin Jo, and Hyerim Bae. <cite>Journal of the Korean Institute of Industrial Engineers</cite>, 2025.</span>
+        </li>
+        <li>
+          <a href="https://doi.org/10.1007/978-3-031-37108-0_24">A Study on the Maintenance of Distributed Lag Model in Time Series Prediction Model</a>
+          <span class="cv-note"><strong>Jungho Choo</strong>, Yu-Jin Kim, and Jung-Ho Eom. ICCSA 2023 Workshops, <cite>Lecture Notes in Computer Science</cite>, 2023.</span>
+        </li>
+        <li>
+          <a href="https://dblp.org/rec/conf/iccsa/EomYC23">Design of an Integrated Cyber Defense Platform for Communication Network Security of Intelligent Smart Units</a>
+          <span class="cv-note">Jung-Ho Eom, Dong-Won Yoon, and <strong>Jungho Choo</strong>. ICCSA 2023 Workshops, <cite>Lecture Notes in Computer Science</cite>, 2023.</span>
+        </li>
+        <li>
+          <a href="https://www.earticle.net/Article/A419103">Forecasting the Occurrence of Voice Phishing using the ARIMA Model</a>
+          <span class="cv-note"><strong>Jungho Choo</strong>, Yonghwi Joo, and Jungho Eom. <cite>Journal of Convergence Security</cite>, 2022.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="cv-section">
+      <h2>Selected conference presentations</h2>
+      <ul class="cv-list" role="list">
+        <li class="cv-entry">
+          <div>
+            <strong>Trajectory Feature Enhanced Spatio Temporal Anomaly Detection for Automated Guided Vehicles</strong>
+            <span class="cv-note">The Second Forum of Computational Intelligence in Jinan and the First Symposium on Computational Intelligence.</span>
+          </div>
+          <span class="cv-date">Nov 2025</span>
+        </li>
+        <li class="cv-entry">
+          <div>
+            <strong>Stage-Synchronized Sampling for Domain Adaptation for Health Indicator Construction</strong>
+            <span class="cv-note">Korean Artificial Intelligence Association Summer Conference.</span>
+          </div>
+          <span class="cv-date">Aug 2025</span>
+        </li>
+        <li class="cv-entry">
+          <div>
+            <a href="https://www.researchgate.net/publication/407242423_ALMA_Adaptive_Lag_Moment_Alignment_for_Domain-Adaptive_Time_Series_Forecasting_of_Ship_Fuel_Consumption">ALMA: Adaptive Lag Moment Alignment for Domain-Adaptive Time Series Forecasting of Ship Fuel Consumption</a>
+            <span class="cv-note">13th International Conference on Logistics and Maritime Systems.</span>
+          </div>
+          <span class="cv-date">2025</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="cv-section">
+      <h2>Honors and awards</h2>
+      <ul class="cv-list" role="list">
+        <li class="cv-entry"><span>Summa cum Laude Academic Excellence Award, Daejeon University</span><span class="cv-date">Feb 2024</span></li>
+        <li class="cv-entry"><span>Silver Prize, 10th Donggyo Talent Award, Surim Foundation</span><span class="cv-date">Dec 2023</span></li>
+      </ul>
+    </section>
+
+    <section class="cv-section">
+      <h2>Patent applications and technology transfer</h2>
+      <ul class="cv-list" role="list">
+        <li class="cv-entry">
+          <div>
+            <strong>Method and System for Constructing Health Indicator based on Domain Adaptation</strong>
+            <span class="cv-note">Korean patent application 10-2026-0180014.</span>
+          </div>
+          <span class="cv-date">Sep 2026</span>
+        </li>
+        <li class="cv-entry">
+          <div>
+            <strong>Method and Apparatus for Controlling Anomalies in Transponder using Sensor Data of Automated Guided Vehicle</strong>
+            <span class="cv-note">Korean patent application 10-2026-0011178. Technology transferred to Dongwon Global Terminal Busan in Feb 2026.</span>
+          </div>
+          <span class="cv-date">Jan 2026</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="cv-section">
+      <h2>Technical skills</h2>
+      <p>Python, R, EViews, and PyTorch. Time-series forecasting, representation learning, domain adaptation, health indicators, remaining useful life prediction, and anomaly detection.</p>
+    </section>
+  </main>
+</body>
+</html>
